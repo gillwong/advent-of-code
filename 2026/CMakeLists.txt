@@ -36,3 +36,7 @@ target_link_libraries(day2 PRIVATE compiler_flags)
 add_executable(day3 day3/main.cpp)
 target_compile_features(day3 PRIVATE cxx_std_23)
 target_link_libraries(day3 PRIVATE compiler_flags)
+
+add_executable(day4 day4/main.cpp)
+target_compile_features(day4 PRIVATE cxx_std_23)
+target_link_libraries(day4 PRIVATE compiler_flags)
